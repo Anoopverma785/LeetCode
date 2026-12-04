@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Anoopverma785/LeetCode/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/Anoopverma785/LeetCode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Anoopverma785/LeetCode/tree/master/0392-is-subsequence) |
+| [0482-license-key-formatting](https://github.com/Anoopverma785/LeetCode/tree/master/0482-license-key-formatting) |
 | [0567-permutation-in-string](https://github.com/Anoopverma785/LeetCode/tree/master/0567-permutation-in-string) |
 | [0709-to-lower-case](https://github.com/Anoopverma785/LeetCode/tree/master/0709-to-lower-case) |
 | [0844-backspace-string-compare](https://github.com/Anoopverma785/LeetCode/tree/master/0844-backspace-string-compare) |
