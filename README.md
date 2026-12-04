@@ -256,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/Anoopverma785/LeetCode/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0682-baseball-game](https://github.com/Anoopverma785/LeetCode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Anoopverma785/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/Anoopverma785/LeetCode/tree/master/1021-remove-outermost-parentheses) |
@@ -268,10 +269,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/Anoopverma785/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/Anoopverma785/LeetCode/tree/master/0590-n-ary-tree-postorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/Anoopverma785/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/Anoopverma785/LeetCode/tree/master/0590-n-ary-tree-postorder-traversal) |
 ## Breadth-First Search
 |  |
 | ------- |
